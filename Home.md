@@ -1,0 +1,1 @@
+For more information about snowmicropyn please visit its [online documentation at ReadTheDocs](https://snowmicropyn.readthedocs.io/en/latest/index.html).
